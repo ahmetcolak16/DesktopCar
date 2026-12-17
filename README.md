@@ -3,6 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Turkish README](https://img.shields.io/badge/README-T%C3%BCrk%C3%A7e-blue)](README.tr.md)
 
+[![.NET CI](https://github.com/ahmetcolak16/DesktopCar/actions/workflows/dotnet-ci.yml/badge.svg)](https://github.com/ahmetcolak16/DesktopCar/actions/workflows/dotnet-ci.yml)
+[![Release](https://img.shields.io/github/v/release/ahmetcolak16/DesktopCar)](https://github.com/ahmetcolak16/DesktopCar/releases/latest)
+
 ![DesktopCar Portfolio Preview](docs/images/preview-banner.png)
 
 > **Visual Note:** The desktop scene above is an **asset composition mockup** built from the real shipped sprites, emotion bubbles, and charging icons on a synthetic background — not a live OS screenshot.
@@ -17,7 +20,46 @@ The project is engineered around a strict separation between a platform-independ
 
 ---
 
-## 2. Screenshots and Demo
+## 2. Installation
+
+**[Download the latest DesktopCar release](https://github.com/ahmetcolak16/DesktopCar/releases/latest)**
+
+### Option A — Prebuilt Windows x64 Packages
+
+| Package | Requirements |
+|---|---|
+| `DesktopCar-Final-Windows-x64.zip` | [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
+| `DesktopCar-Final-Windows-x64-Standalone.zip` | No separate runtime installation required |
+
+Both packages target Windows 10/11 x64. Choose the standalone package if you do not have the required runtime installed.
+
+1. Download your preferred ZIP package from the release Assets section.
+2. Extract the entire archive into a folder.
+3. Launch `DesktopCar.Spike.exe`.
+4. Right-click the car to access its controls and settings.
+
+### Windows SmartScreen Notice
+
+> [!NOTE]
+> DesktopCar is currently distributed without a digital code-signing certificate. Windows SmartScreen may display a warning when launching the application for the first time.
+
+Download only from the official GitHub Releases page. Compare the SHA-256 checksum of the downloaded ZIP with the checksum shown for that asset on GitHub.
+
+For example, run PowerShell in the folder containing the standalone ZIP:
+
+```powershell
+Get-FileHash -LiteralPath '.\DesktopCar-Final-Windows-x64-Standalone.zip' -Algorithm SHA256
+```
+
+For the framework-dependent package, substitute its filename. A matching checksum confirms file integrity, not application safety. If the checksum differs, do not run the file. If you trust the verified download, you may select **More info → Run anyway** when that option is available. Disabling Windows Defender or other security features is not required.
+
+### Option B — From Source
+
+Prerequisites: Windows 10 or 11 (x64) and the [.NET 10 SDK](https://dotnet.microsoft.com/). Follow the build instructions below.
+
+---
+
+## 3. Screenshots and Demo
 
 ### Custom 3D Vehicles — Misket & Kıvılcım
 
@@ -31,11 +73,11 @@ The project is engineered around a strict separation between a platform-independ
 
 ![Simulated Desktop Composition Mockup](docs/images/desktop-mockup.png)
 
-*No live desktop video/GIF is bundled in this repository; live interactive desktop verification (mixed-DPI monitors, real audio hardware, and tray UX) is documented under [Known Limitations](docs/known-limitations.md).*
+*No live desktop video/GIF is bundled in this repository; remaining live interactive desktop validation requirements are documented under [Known Limitations](docs/known-limitations.md).*
 
 ---
 
-## 3. Key Features
+## 4. Key Features
 
 - **Two Switchable Custom Vehicles:** Switch at runtime between **Misket** (compact turquoise hatchback, default) and **Kıvılcım** (low-slung red sports coupe) via the context menu (`Car -> Misket / Kıvılcım`), with the selection persisted locally across restarts.
 - **Deterministic Behavioral State Machine:** Rule-based, fixed-step (`16 ms`) simulation engine — no machine learning or opaque models — with 3 behavior modes (`Calm`, `Playful`, `Shy`), 5 personality profiles (`Aloof`, `Balanced`, `Playful`, `Clingy`, `Curious`), 3 dynamic moods (`Calm`, `Curious`, `Skittish`), and multi-stage cursor interaction states (`Passive`, `SeekAttention`, `SoftDisengage`, `Sulking`, `ReEngage`, `Rewarded`).
@@ -49,7 +91,7 @@ The project is engineered around a strict separation between a platform-independ
 
 ---
 
-## 4. Architecture
+## 5. Architecture
 
 `DesktopCar.Core` contains zero references to Windows Forms, Win32 APIs, file I/O, GDI+, or audio playback, enabling fast headless testing and deterministic replay. `DesktopCar.Spike` supplies platform adapters (`WindowsEnvironment`, `AssetCatalog`, `SoundService`, `SettingsStore`, `LogService`) and renders immutable `SimulationSnapshot` outputs produced once per `16 ms` tick.
 
@@ -100,7 +142,7 @@ Full architectural breakdown: [docs/architecture.md](docs/architecture.md).
 
 ---
 
-## 5. Technology Stack
+## 6. Technology Stack
 
 | Layer | Technology | Notes |
 |---|---|---|
@@ -112,7 +154,7 @@ Full architectural breakdown: [docs/architecture.md](docs/architecture.md).
 
 ---
 
-## 6. Behavior and Simulation System
+## 7. Behavior and Simulation System
 
 DesktopCar's autonomous life is driven entirely by a **deterministic, rule-based state machine and priority coordinator** (no ML/AI inference at runtime):
 
@@ -130,7 +172,7 @@ DesktopCar's autonomous life is driven entirely by a **deterministic, rule-based
 
 ---
 
-## 7. Custom Cars and Assets
+## 8. Custom Cars and Assets
 
 The repository ships **135 PNG** images and **4 WAV** audio files — all legacy unverified cars, bubbles, and sounds have been replaced:
 
@@ -140,19 +182,6 @@ The repository ships **135 PNG** images and **4 WAV** audio files — all legacy
 - **7 Charging Stage Icons (7 PNGs):** Original `16×16` RGBA pixel-art battery bars (`charge_0.png`..`charge_6.png`) hand-drawn directly by the project author with no external images (no generation script by design).
 
 All deterministic pipelines (`.glb` meshes, 32 bubbles, 4 Retro WAVs) were re-executed and verified by exact SHA256 hash match. See [ASSET_PROVENANCE.md](ASSET_PROVENANCE.md) and [docs/asset-generation.md](docs/asset-generation.md).
-
----
-
-## 8. Installation
-
-### Option A — Prebuilt Windows x64 Packages
-
-- **Framework-Dependent (`DesktopCar-Final-Windows-x64.zip`):** Requires the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) installed on Windows 10/11 x64. Extract and run `DesktopCar.Spike.exe`.
-- **Self-Contained (`DesktopCar-Final-Windows-x64-Standalone.zip`):** Bundles the .NET 10 Windows Desktop Runtime — no separate runtime installation required. Extract and run `DesktopCar.Spike.exe`.
-
-### Option B — From Source
-
-Prerequisites: Windows 10 or 11 (x64) and the [.NET 10 SDK](https://dotnet.microsoft.com/).
 
 ---
 
@@ -199,6 +228,8 @@ dotnet test DesktopCar.slnx -c Debug --collect:"XPlat Code Coverage" --results-d
 ```
 
 ### Verified Test & Coverage Summary
+
+- **GitHub Actions CI:** The initial release commit completed the [.NET CI workflow successfully](https://github.com/ahmetcolak16/DesktopCar/actions/runs/50144687296).
 
 - **Automated Tests:** **253 / 253 passed** across 3 consecutive Release runs (`165` in `DesktopCar.Core.Tests`, `88` in `DesktopCar.Spike.Tests`, `0` failed, `0` skipped).
 - **Golden Trace Determinism:** `legacy-seed42.json` (`SHA256: 5D3034E12E7A6758A2CFEA803EC1DAE921BF01759FF26E986E7A45BE4FE10700`) and `normalized-angle-seed42.json` preserved unmodified and passing.
@@ -253,7 +284,7 @@ DesktopCar.slnx
 .gitignore
 .github/
   workflows/
-    dotnet-ci.yml                  # Windows .NET 10 CI workflow (not yet run on GitHub)
+    dotnet-ci.yml                  # Windows .NET 10 CI workflow
 README.md
 README.tr.md
 CHANGELOG.md
@@ -291,8 +322,12 @@ tools/
 ## 14. Known Limitations
 
 - **Windows x64 Only:** The host layer relies on Windows Forms, GDI+, and Win32 P/Invoke (`user32.dll`, `dwmapi.dll`).
-- **Manual Live-Desktop Verification Needed:** Automated STA tests cover logic, paint color-key checks, menu actions, and disposal, but live desktop UX (multi-monitor mixed-DPI visuals, physical audio hardware playback, real `Alt+Tab` drags, and tray interactions) must be validated manually on a physical Windows desktop.
-- **CI Workflow Status:** `.github/workflows/dotnet-ci.yml` has been configured and aligned with local verified commands, but has not yet been executed on GitHub Actions.
+- **Manual Live-Desktop Verification Needed:** Automated STA tests cover logic, paint color-key checks, menu actions, and disposal, but live desktop UX (multi-monitor mixed-DPI visuals, physical audio hardware playback, real `Alt+Tab` drags, and tray interactions) requires further manual validation on physical Windows desktops. A basic smoke test of the downloaded standalone release confirmed movement, sound playback, and mouse reactions.
+- **Fuel Persistence:** Fuel level resets on application restart; persistence is planned for a future release.
+- **Long-Running Stability:** Extended live CPU and memory stability testing remains pending.
+- **Mixed-DPI Validation:** Physical multi-monitor configurations with different DPI scaling still require dedicated validation.
+
+Planned improvements are tracked in [GitHub Issues](https://github.com/ahmetcolak16/DesktopCar/issues).
 
 Full list: [docs/known-limitations.md](docs/known-limitations.md).
 
