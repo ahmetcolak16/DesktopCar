@@ -1,0 +1,482 @@
+[
+  {
+    "frame": 0,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 912,
+        "Y": 472
+      },
+      "Velocity": {
+        "IsEmpty": true,
+        "X": 0,
+        "Y": 0
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 274,
+        "Y": 136
+      },
+      "Heading": 5.824,
+      "VisualHeading": 0.6406372,
+      "Fuel": 99.9968,
+      "State": 2,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1,
+      "VisualTiltDegrees": 0.008648603,
+      "VisualDrawOffset": {
+        "IsEmpty": true,
+        "X": 0,
+        "Y": 0
+      },
+      "VisualJitter": {
+        "IsEmpty": true,
+        "X": 0,
+        "Y": 0
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": null,
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 0,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 10,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 912.5557,
+        "Y": 472.47464
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": 0.55573714,
+        "Y": 0.47464436
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 1302,
+        "Y": 652
+      },
+      "Heading": 40.5,
+      "VisualHeading": 25.361713,
+      "Fuel": 99.98208000000004,
+      "State": 6,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1,
+      "VisualTiltDegrees": 0.013090689,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.19019675,
+        "Y": 0.090156354
+      },
+      "VisualJitter": {
+        "IsEmpty": true,
+        "X": 0,
+        "Y": 0
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "GoToPoint",
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 100,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 1286.1425,
+        "Y": 644.90765
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": 2.5086546,
+        "Y": 1.3393745
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 1279.5637,
+        "Y": 642.69574
+      },
+      "Heading": 28.097826,
+      "VisualHeading": 25.037619,
+      "Fuel": 99.69407999999943,
+      "State": 6,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1.000528,
+      "VisualTiltDegrees": 0.018070722,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": -0.28586304,
+        "Y": -0.13229163
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 0.009173537
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "FollowCursor",
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 300,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 1313.918,
+        "Y": 675.2088
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": -0.32245263,
+        "Y": 0.6421823
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 1312.3757,
+        "Y": 678.28033
+      },
+      "Heading": 116.66215,
+      "VisualHeading": 471.89798,
+      "Fuel": 99.05407999999808,
+      "State": 6,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 2,
+      "VisualScale": 1.0032996,
+      "VisualTiltDegrees": 0.0036463744,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.009712086,
+        "Y": -0.026749019
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 0.06552524
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "FollowCursor",
+      "QueuedActionCount": 1,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 500,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 1336.7806,
+        "Y": 678.00696
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": -1.1442629,
+        "Y": 1.4227755
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 16,
+        "Y": 16
+      },
+      "Heading": 128.80788,
+      "VisualHeading": 812.16644,
+      "Fuel": 98.41407999999673,
+      "State": 6,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 2,
+      "VisualScale": 1.0027716,
+      "VisualTiltDegrees": 0.19730398,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": -0.009430731,
+        "Y": 0.27488986
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 0.056351706
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "FleeCursor",
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 700,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 237.10468,
+        "Y": 208.85907
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": -3.1842675,
+        "Y": -2.49958
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 86,
+        "Y": 753
+      },
+      "Heading": -141.86887,
+      "VisualHeading": 940.67474,
+      "Fuel": 97.77407999999538,
+      "State": 1,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 2,
+      "VisualScale": 1.0000004,
+      "VisualTiltDegrees": -0.01953847,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.040050406,
+        "Y": 0.034418073
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 8.427033E-12
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": null,
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 0,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 800,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 116.6194,
+        "Y": 443.19437
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": 0.39053184,
+        "Y": 1.0121953
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 86,
+        "Y": 753
+      },
+      "Heading": 68.90206,
+      "VisualHeading": 805.74347,
+      "Fuel": 97.49055999999494,
+      "State": 7,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1.0000004,
+      "VisualTiltDegrees": -0.016877728,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.02514511,
+        "Y": 0.19466816
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 2.3742123E-18
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "HalfCircle",
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 810,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 132.26125,
+        "Y": 468.05353
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": 2.5158796,
+        "Y": 2.8640382
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 86,
+        "Y": 753
+      },
+      "Heading": 48.702705,
+      "VisualHeading": 786.0833,
+      "Fuel": 97.45855999999488,
+      "State": 7,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1.0000004,
+      "VisualTiltDegrees": -0.06339708,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.07841427,
+        "Y": 0.3016129
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 5.254169E-19
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": "HalfCircle",
+      "QueuedActionCount": 1,
+      "IsMuted": false,
+      "BehaviorOwner": 2,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 1000,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 276.08588,
+        "Y": 384.7346
+      },
+      "Velocity": {
+        "IsEmpty": true,
+        "X": 0,
+        "Y": 0
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 86,
+        "Y": 753
+      },
+      "Heading": -98.61056,
+      "VisualHeading": 260.4705,
+      "Fuel": 96.90623999999396,
+      "State": 0,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1.0000004,
+      "VisualTiltDegrees": -0.00030147302,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": -0.00038220477,
+        "Y": 0.0035739918
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0,
+        "Y": 0.14403355
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": null,
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 0,
+      "CanAcceptMovementCommands": true
+    }
+  },
+  {
+    "frame": 1700,
+    "state": {
+      "Position": {
+        "IsEmpty": false,
+        "X": 1509.0393,
+        "Y": 818.99066
+      },
+      "Velocity": {
+        "IsEmpty": false,
+        "X": 0.43579993,
+        "Y": 0.38093692
+      },
+      "Target": {
+        "IsEmpty": false,
+        "X": 29,
+        "Y": 186
+      },
+      "Heading": 41.15702,
+      "VisualHeading": 36.014835,
+      "Fuel": 95.39967999999404,
+      "State": 1,
+      "Reaction": 0,
+      "Interaction": 0,
+      "BehaviorMode": 1,
+      "PersonalityProfile": 1,
+      "Mood": 1,
+      "VisualScale": 1.001855,
+      "VisualTiltDegrees": 0.006625399,
+      "VisualDrawOffset": {
+        "IsEmpty": false,
+        "X": 0.10997746,
+        "Y": 0.08004437
+      },
+      "VisualJitter": {
+        "IsEmpty": false,
+        "X": 0.30637124,
+        "Y": -0.091214016
+      },
+      "ActiveBubbleIcon": null,
+      "BubbleRemaining": "00:00:00",
+      "CurrentAction": null,
+      "QueuedActionCount": 0,
+      "IsMuted": false,
+      "BehaviorOwner": 0,
+      "CanAcceptMovementCommands": true
+    }
+  }
+]

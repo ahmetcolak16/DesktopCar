@@ -1,0 +1,46 @@
+{
+  "name": "DesktopCar Retro Bubble Palette",
+  "format": "RGBA",
+  "binary_alpha_only": true,
+  "forbidden_colors": ["#FF00FF"],
+  "colors": {
+    ".": {"name": "transparent", "hex": "#00000000", "rgba": [0, 0, 0, 0]},
+    "O": {"name": "outline", "hex": "#202338", "rgba": [32, 35, 56, 255]},
+    "S": {"name": "shadow", "hex": "#A8B4C8", "rgba": [168, 180, 200, 255]},
+    "B": {"name": "bubble", "hex": "#FFF6E5", "rgba": [255, 246, 229, 255]},
+    "H": {"name": "highlight", "hex": "#FFFFFF", "rgba": [255, 255, 255, 255]},
+    "w": {"name": "bubble_warm_shade", "hex": "#E8DAC0", "rgba": [232, 218, 192, 255]},
+    "d": {"name": "slate_dark", "hex": "#464E68", "rgba": [70, 78, 104, 255]},
+    "g": {"name": "slate_mid", "hex": "#7A86A0", "rgba": [122, 134, 160, 255]},
+
+    "Y": {"name": "yellow", "hex": "#FFD45C", "rgba": [255, 212, 92, 255]},
+    "y": {"name": "yellow_light", "hex": "#FFF1A8", "rgba": [255, 241, 168, 255]},
+    "D": {"name": "yellow_dark", "hex": "#D99326", "rgba": [217, 147, 38, 255]},
+
+    "N": {"name": "orange", "hex": "#FF953D", "rgba": [255, 149, 61, 255]},
+    "n": {"name": "orange_dark", "hex": "#C95E1E", "rgba": [201, 94, 30, 255]},
+
+    "R": {"name": "red", "hex": "#F04452", "rgba": [240, 68, 82, 255]},
+    "r": {"name": "red_dark", "hex": "#B02238", "rgba": [176, 34, 56, 255]},
+    "L": {"name": "red_light", "hex": "#FF8590", "rgba": [255, 133, 144, 255]},
+
+    "P": {"name": "pink", "hex": "#FF729D", "rgba": [255, 114, 157, 255]},
+    "p": {"name": "pink_light", "hex": "#FFB5CE", "rgba": [255, 181, 206, 255]},
+    "q": {"name": "pink_dark", "hex": "#CC4370", "rgba": [204, 67, 112, 255]},
+
+    "U": {"name": "blue", "hex": "#46A6FF", "rgba": [70, 166, 255, 255]},
+    "u": {"name": "blue_dark", "hex": "#2464B8", "rgba": [36, 100, 184, 255]},
+    "a": {"name": "blue_light", "hex": "#9FD6FF", "rgba": [159, 214, 255, 255]},
+    "f": {"name": "face_cool", "hex": "#CFE6FA", "rgba": [207, 230, 250, 255]},
+
+    "C": {"name": "cyan", "hex": "#49D6D0", "rgba": [73, 214, 208, 255]},
+    "c": {"name": "cyan_dark", "hex": "#249199", "rgba": [36, 145, 153, 255]},
+
+    "G": {"name": "green", "hex": "#65D98A", "rgba": [101, 217, 138, 255]},
+    "e": {"name": "green_dark", "hex": "#33995B", "rgba": [51, 153, 91, 255]},
+
+    "V": {"name": "purple", "hex": "#9974F5", "rgba": [153, 116, 245, 255]},
+    "v": {"name": "purple_dark", "hex": "#6243B8", "rgba": [98, 67, 184, 255]},
+    "l": {"name": "purple_light", "hex": "#C9B5FF", "rgba": [201, 181, 255, 255]}
+  }
+}

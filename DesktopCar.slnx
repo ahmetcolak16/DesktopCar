@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DesktopCar.Core/DesktopCar.Core.csproj" />
+    <Project Path="src/DesktopCar.Spike/DesktopCar.Spike.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DesktopCar.Core.Tests/DesktopCar.Core.Tests.csproj" />
+    <Project Path="tests/DesktopCar.Spike.Tests/DesktopCar.Spike.Tests.csproj" />
+  </Folder>
+</Solution>

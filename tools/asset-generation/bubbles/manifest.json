@@ -1,0 +1,365 @@
+{
+  "collection": "DesktopCar Custom Emotion Bubbles",
+  "version": "1.0.0",
+  "total_icons": 32,
+  "resolutions": [
+    "16x16",
+    "32x32"
+  ],
+  "format": "PNG RGBA (binary alpha: 0 or 255, no anti-aliasing, no #FF00FF)",
+  "palette_file": "source/palette.json",
+  "icons": [
+    {
+      "id": "01",
+      "name": "happy_smile",
+      "file": "happy_smile.png",
+      "category": "HAPPY",
+      "description": "Warm smiling face",
+      "paths": {
+        "16x16": "16x16/happy_smile.png",
+        "32x32": "32x32/happy_smile.png"
+      }
+    },
+    {
+      "id": "02",
+      "name": "happy_laugh",
+      "file": "happy_laugh.png",
+      "category": "HAPPY",
+      "description": "Laughing face with closed eyes",
+      "paths": {
+        "16x16": "16x16/happy_laugh.png",
+        "32x32": "32x32/happy_laugh.png"
+      }
+    },
+    {
+      "id": "03",
+      "name": "happy_star",
+      "file": "happy_star.png",
+      "category": "HAPPY",
+      "description": "Bright golden 5-point star",
+      "paths": {
+        "16x16": "16x16/happy_star.png",
+        "32x32": "32x32/happy_star.png"
+      }
+    },
+    {
+      "id": "04",
+      "name": "happy_sparkle",
+      "file": "happy_sparkle.png",
+      "category": "HAPPY",
+      "description": "Multi-size golden sparkles",
+      "paths": {
+        "16x16": "16x16/happy_sparkle.png",
+        "32x32": "32x32/happy_sparkle.png"
+      }
+    },
+    {
+      "id": "05",
+      "name": "love_heart",
+      "file": "love_heart.png",
+      "category": "LOVE",
+      "description": "Glossy red pixel heart",
+      "paths": {
+        "16x16": "16x16/love_heart.png",
+        "32x32": "32x32/love_heart.png"
+      }
+    },
+    {
+      "id": "06",
+      "name": "love_double_heart",
+      "file": "love_double_heart.png",
+      "category": "LOVE",
+      "description": "Large and small pink hearts",
+      "paths": {
+        "16x16": "16x16/love_double_heart.png",
+        "32x32": "32x32/love_double_heart.png"
+      }
+    },
+    {
+      "id": "07",
+      "name": "love_kiss",
+      "file": "love_kiss.png",
+      "category": "LOVE",
+      "description": "Kissing face with tiny heart",
+      "paths": {
+        "16x16": "16x16/love_kiss.png",
+        "32x32": "32x32/love_kiss.png"
+      }
+    },
+    {
+      "id": "08",
+      "name": "love_blush",
+      "file": "love_blush.png",
+      "category": "LOVE",
+      "description": "Shy blushing face",
+      "paths": {
+        "16x16": "16x16/love_blush.png",
+        "32x32": "32x32/love_blush.png"
+      }
+    },
+    {
+      "id": "09",
+      "name": "angry_face",
+      "file": "angry_face.png",
+      "category": "ANGRY",
+      "description": "Furrowed red angry face",
+      "paths": {
+        "16x16": "16x16/angry_face.png",
+        "32x32": "32x32/angry_face.png"
+      }
+    },
+    {
+      "id": "10",
+      "name": "angry_exclamation",
+      "file": "angry_exclamation.png",
+      "category": "ANGRY",
+      "description": "Bold red exclamation mark",
+      "paths": {
+        "16x16": "16x16/angry_exclamation.png",
+        "32x32": "32x32/angry_exclamation.png"
+      }
+    },
+    {
+      "id": "11",
+      "name": "angry_fire",
+      "file": "angry_fire.png",
+      "category": "ANGRY",
+      "description": "Yellow-orange-red pixel flame",
+      "paths": {
+        "16x16": "16x16/angry_fire.png",
+        "32x32": "32x32/angry_fire.png"
+      }
+    },
+    {
+      "id": "12",
+      "name": "angry_symbol",
+      "file": "angry_symbol.png",
+      "category": "ANGRY",
+      "description": "Comic anger vein cross",
+      "paths": {
+        "16x16": "16x16/angry_symbol.png",
+        "32x32": "32x32/angry_symbol.png"
+      }
+    },
+    {
+      "id": "13",
+      "name": "sleepy_zzz",
+      "file": "sleepy_zzz.png",
+      "category": "SLEEPY",
+      "description": "Ascending pixel Z letters",
+      "paths": {
+        "16x16": "16x16/sleepy_zzz.png",
+        "32x32": "32x32/sleepy_zzz.png"
+      }
+    },
+    {
+      "id": "14",
+      "name": "sleepy_moon",
+      "file": "sleepy_moon.png",
+      "category": "SLEEPY",
+      "description": "Crescent moon and star",
+      "paths": {
+        "16x16": "16x16/sleepy_moon.png",
+        "32x32": "32x32/sleepy_moon.png"
+      }
+    },
+    {
+      "id": "15",
+      "name": "sleepy_yawn",
+      "file": "sleepy_yawn.png",
+      "category": "SLEEPY",
+      "description": "Drowsy yawning face",
+      "paths": {
+        "16x16": "16x16/sleepy_yawn.png",
+        "32x32": "32x32/sleepy_yawn.png"
+      }
+    },
+    {
+      "id": "16",
+      "name": "sleepy_dream",
+      "file": "sleepy_dream.png",
+      "category": "SLEEPY",
+      "description": "Peaceful sleeping face",
+      "paths": {
+        "16x16": "16x16/sleepy_dream.png",
+        "32x32": "32x32/sleepy_dream.png"
+      }
+    },
+    {
+      "id": "17",
+      "name": "curious_question",
+      "file": "curious_question.png",
+      "category": "CURIOUS",
+      "description": "Sky-blue question mark",
+      "paths": {
+        "16x16": "16x16/curious_question.png",
+        "32x32": "32x32/curious_question.png"
+      }
+    },
+    {
+      "id": "18",
+      "name": "curious_search",
+      "file": "curious_search.png",
+      "category": "CURIOUS",
+      "description": "Diagonal pixel magnifying glass",
+      "paths": {
+        "16x16": "16x16/curious_search.png",
+        "32x32": "32x32/curious_search.png"
+      }
+    },
+    {
+      "id": "19",
+      "name": "curious_bulb",
+      "file": "curious_bulb.png",
+      "category": "CURIOUS",
+      "description": "Glowing yellow lightbulb",
+      "paths": {
+        "16x16": "16x16/curious_bulb.png",
+        "32x32": "32x32/curious_bulb.png"
+      }
+    },
+    {
+      "id": "20",
+      "name": "curious_thinking",
+      "file": "curious_thinking.png",
+      "category": "CURIOUS",
+      "description": "Three thinking ellipsis dots",
+      "paths": {
+        "16x16": "16x16/curious_thinking.png",
+        "32x32": "32x32/curious_thinking.png"
+      }
+    },
+    {
+      "id": "21",
+      "name": "scared_sweat",
+      "file": "scared_sweat.png",
+      "category": "SCARED",
+      "description": "Glossy blue sweat drop",
+      "paths": {
+        "16x16": "16x16/scared_sweat.png",
+        "32x32": "32x32/scared_sweat.png"
+      }
+    },
+    {
+      "id": "22",
+      "name": "scared_surprise",
+      "file": "scared_surprise.png",
+      "category": "SCARED",
+      "description": "Wide-eyed surprised face",
+      "paths": {
+        "16x16": "16x16/scared_surprise.png",
+        "32x32": "32x32/scared_surprise.png"
+      }
+    },
+    {
+      "id": "23",
+      "name": "scared_shiver",
+      "file": "scared_shiver.png",
+      "category": "SCARED",
+      "description": "Shivering face with motion lines",
+      "paths": {
+        "16x16": "16x16/scared_shiver.png",
+        "32x32": "32x32/scared_shiver.png"
+      }
+    },
+    {
+      "id": "24",
+      "name": "scared_panic",
+      "file": "scared_panic.png",
+      "category": "SCARED",
+      "description": "Panicked screaming face",
+      "paths": {
+        "16x16": "16x16/scared_panic.png",
+        "32x32": "32x32/scared_panic.png"
+      }
+    },
+    {
+      "id": "25",
+      "name": "sad_tear",
+      "file": "sad_tear.png",
+      "category": "SAD",
+      "description": "Sad face with blue teardrop",
+      "paths": {
+        "16x16": "16x16/sad_tear.png",
+        "32x32": "32x32/sad_tear.png"
+      }
+    },
+    {
+      "id": "26",
+      "name": "sad_broken_heart",
+      "file": "sad_broken_heart.png",
+      "category": "SAD",
+      "description": "Cracked broken red heart",
+      "paths": {
+        "16x16": "16x16/sad_broken_heart.png",
+        "32x32": "32x32/sad_broken_heart.png"
+      }
+    },
+    {
+      "id": "27",
+      "name": "sad_rain",
+      "file": "sad_rain.png",
+      "category": "SAD",
+      "description": "Rain cloud with blue drops",
+      "paths": {
+        "16x16": "16x16/sad_rain.png",
+        "32x32": "32x32/sad_rain.png"
+      }
+    },
+    {
+      "id": "28",
+      "name": "sad_lonely",
+      "file": "sad_lonely.png",
+      "category": "SAD",
+      "description": "Downcast lonely face",
+      "paths": {
+        "16x16": "16x16/sad_lonely.png",
+        "32x32": "32x32/sad_lonely.png"
+      }
+    },
+    {
+      "id": "29",
+      "name": "playful_music",
+      "file": "playful_music.png",
+      "category": "PLAYFUL",
+      "description": "Colorful beamed music notes",
+      "paths": {
+        "16x16": "16x16/playful_music.png",
+        "32x32": "32x32/playful_music.png"
+      }
+    },
+    {
+      "id": "30",
+      "name": "playful_confetti",
+      "file": "playful_confetti.png",
+      "category": "PLAYFUL",
+      "description": "Festive confetti burst",
+      "paths": {
+        "16x16": "16x16/playful_confetti.png",
+        "32x32": "32x32/playful_confetti.png"
+      }
+    },
+    {
+      "id": "31",
+      "name": "playful_trophy",
+      "file": "playful_trophy.png",
+      "category": "PLAYFUL",
+      "description": "Gleaming golden trophy",
+      "paths": {
+        "16x16": "16x16/playful_trophy.png",
+        "32x32": "32x32/playful_trophy.png"
+      }
+    },
+    {
+      "id": "32",
+      "name": "playful_race",
+      "file": "playful_race.png",
+      "category": "PLAYFUL",
+      "description": "Checkered racing flag",
+      "paths": {
+        "16x16": "16x16/playful_race.png",
+        "32x32": "32x32/playful_race.png"
+      }
+    }
+  ]
+}

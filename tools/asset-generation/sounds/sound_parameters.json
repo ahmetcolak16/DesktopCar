@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "seed": 20261217,
+  "sample_rate": 44100,
+  "bit_depth": 16,
+  "channels": 1,
+  "max_peak_dbfs": -3.0,
+  "collections": {
+    "retro": {
+      "label": "Retro",
+      "description": "Warm 8-bit chiptune aesthetic using band-limited pulse and triangle waves with short arpeggios and controlled low-pass filtering.",
+      "sounds": {
+        "click": { "duration_ms": 200, "target_peak_dbfs": -5.5, "lowpass_hz": 3200 },
+        "curious": { "duration_ms": 450, "target_peak_dbfs": -5.5, "lowpass_hz": 3100 },
+        "idle": { "duration_ms": 700, "target_peak_dbfs": -10.5, "lowpass_hz": 1700 },
+        "panic": { "duration_ms": 500, "target_peak_dbfs": -5.0, "lowpass_hz": 3000 }
+      }
+    },
+    "cute_robot": {
+      "label": "Cute Robot",
+      "description": "Expressive living-character robotic vocalizations with smooth pitch glides, gentle FM formants, and warm purr-like harmonics.",
+      "sounds": {
+        "click": { "duration_ms": 155, "target_peak_dbfs": -4.0, "lowpass_hz": 5500 },
+        "curious": { "duration_ms": 370, "target_peak_dbfs": -4.0, "lowpass_hz": 5200 },
+        "idle": { "duration_ms": 580, "target_peak_dbfs": -9.0, "lowpass_hz": 2400 },
+        "panic": { "duration_ms": 430, "target_peak_dbfs": -3.6, "lowpass_hz": 4800 }
+      }
+    },
+    "soft_digital": {
+      "label": "Soft Digital",
+      "description": "Modern premium UI tones built from pure sine waves, soft bell harmonics, and natural fatigue-free decay.",
+      "sounds": {
+        "click": { "duration_ms": 130, "target_peak_dbfs": -4.5, "lowpass_hz": 4500 },
+        "curious": { "duration_ms": 350, "target_peak_dbfs": -4.5, "lowpass_hz": 4200 },
+        "idle": { "duration_ms": 560, "target_peak_dbfs": -9.5, "lowpass_hz": 2000 },
+        "panic": { "duration_ms": 390, "target_peak_dbfs": -4.0, "lowpass_hz": 3800 }
+      }
+    }
+  }
+}

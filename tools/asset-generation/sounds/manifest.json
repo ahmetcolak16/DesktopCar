@@ -1,0 +1,141 @@
+{
+  "name": "DesktopCar Custom Synthesized Sound Effects",
+  "version": "1.0.0",
+  "origin": "100% mathematically synthesized from scratch in Python (NumPy, SciPy, wave). No external audio samples or third-party recordings used.",
+  "deterministic_seed": 20261217,
+  "format": {
+    "container": "WAV PCM",
+    "sample_rate_hz": 44100,
+    "bit_depth": 16,
+    "channels": 1,
+    "max_peak_dbfs": -3.0
+  },
+  "libraries": [
+    "numpy",
+    "scipy",
+    "wave",
+    "matplotlib"
+  ],
+  "sounds": [
+    {
+      "collection": "retro",
+      "cue": "click",
+      "path": "retro/click.wav",
+      "duration_ms": 200,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "a5d9a68c108f954f0adcdd544d0b3402e8c3eebf5f4c3ff1d8a7aa79bcbe8d46"
+    },
+    {
+      "collection": "retro",
+      "cue": "curious",
+      "path": "retro/curious.wav",
+      "duration_ms": 450,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "a967a885e23f5c01484d0c770900343179bf51db2464e791e2f3ea288fc4be51"
+    },
+    {
+      "collection": "retro",
+      "cue": "idle",
+      "path": "retro/idle.wav",
+      "duration_ms": 700,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "baa16ffb041cf0fc9d64057dd8909db07c45900b0cf13a2cc1262a8c9c466c81"
+    },
+    {
+      "collection": "retro",
+      "cue": "panic",
+      "path": "retro/panic.wav",
+      "duration_ms": 500,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "796b9555bd7a39e4dbd74681f16eb942a7283fbfff9b22ac2f660d95aedd261a"
+    },
+    {
+      "collection": "cute_robot",
+      "cue": "click",
+      "path": "cute_robot/click.wav",
+      "duration_ms": 155,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "b3e572aeb3c5c8f1263cd5d83fa1749af67d679655f0df1c19c648d4e94ff532"
+    },
+    {
+      "collection": "cute_robot",
+      "cue": "curious",
+      "path": "cute_robot/curious.wav",
+      "duration_ms": 370,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "36103c0e9876b814a1971677d12bb63e0f0e399f94ff17b812c3fc050bc3a2b2"
+    },
+    {
+      "collection": "cute_robot",
+      "cue": "idle",
+      "path": "cute_robot/idle.wav",
+      "duration_ms": 580,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "d30414dcbb75e6d48e532c2ac40dcba619c8e9dd90b5f77574ec6d031810b1f2"
+    },
+    {
+      "collection": "cute_robot",
+      "cue": "panic",
+      "path": "cute_robot/panic.wav",
+      "duration_ms": 430,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "4556dae6a95d7e91af17709b1d5b7478119a7f09dd86d9a3f7e6226515c09da6"
+    },
+    {
+      "collection": "soft_digital",
+      "cue": "click",
+      "path": "soft_digital/click.wav",
+      "duration_ms": 130,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "806324d2c0276ef8e6fc1edb63af649b9cac9ab9feabbb21a27e69a03524559d"
+    },
+    {
+      "collection": "soft_digital",
+      "cue": "curious",
+      "path": "soft_digital/curious.wav",
+      "duration_ms": 350,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "edadad60b21b7a9711a3bd3ed40076986b24ba2b360460948c44617c988116e5"
+    },
+    {
+      "collection": "soft_digital",
+      "cue": "idle",
+      "path": "soft_digital/idle.wav",
+      "duration_ms": 560,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "5b0babca0d0d0e779ee92833fc462cae52f19219cdb2d5a7e56ecc37d8845b84"
+    },
+    {
+      "collection": "soft_digital",
+      "cue": "panic",
+      "path": "soft_digital/panic.wav",
+      "duration_ms": 390,
+      "sample_rate": 44100,
+      "bit_depth": 16,
+      "channels": 1,
+      "sha256": "503eda9eaacff701bec792e01c456907adf57972939549c567e1fed1d476c4e5"
+    }
+  ]
+}
